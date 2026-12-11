@@ -25,7 +25,7 @@ const Footer = () => {
                 </div>
             </div>
             <p className="py-4 text-center text-sm md:text-base text-gray-500/80">
-                Copyright {new Date().getFullYear()} © GreatStack.dev All Right Reserved.
+                © {new Date().getFullYear()} GreenCart. Built by Shaban Bargal.
             </p>
         </div>
     );
