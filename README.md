@@ -1,8 +1,8 @@
 # E-Commerce Website (MERN)
 
-A full-stack grocery store: browse products by category, search, add to cart, create an account, place an order (cash on delivery or Stripe), and manage everything from a seller dashboard.
-
 Live demo: https://e-commerce-website-nu-fawn.vercel.app
+
+A full-stack grocery store: browse products by category, search, add to cart, create an account, place an order (cash on delivery or Stripe), and manage everything from a seller dashboard.
 
 ## Features
 
