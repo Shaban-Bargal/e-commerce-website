@@ -33,13 +33,8 @@ app.use(express.json());
 app.use(
     cors({
         origin: function (origin, callback) {
-            // السماح بـ localhost بأي بورت، وأي رابط vercel، وأي رابط GitHub Pages، وأي طلب بدون origin (زي الموبايل)
-            if (
-                !origin ||
-                /https?:\/\/localhost(:\d+)?$/.test(origin) ||
-                origin.endsWith(".vercel.app") ||
-                origin.endsWith(".github.io")
-            ) {
+            // السماح بـ localhost بأي بورت، وأي رابط vercel، وأي طلب بدون origin (زي الموبايل)
+            if (!origin || /https?:\/\/localhost(:\d+)?$/.test(origin) || origin.endsWith(".vercel.app")) {
                 callback(null, true);
             } else {
                 callback(new Error("Not allowed by CORS"));
